@@ -44,3 +44,8 @@ LiteLLM (`--model`) można podłączyć później — domyślnie dostępny jest 
 ## License
 
 Licensed under Apache-2.0.
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
